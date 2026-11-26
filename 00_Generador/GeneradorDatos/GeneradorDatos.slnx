@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GeneradorDatos.vcxproj" Id="a7c48fe3-4cb8-4317-b2fc-847addf91013" />
+</Solution>

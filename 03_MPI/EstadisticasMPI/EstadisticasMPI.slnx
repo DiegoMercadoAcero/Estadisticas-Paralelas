@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EstadisticasMPI.vcxproj" Id="a7d00277-a4a5-4b0f-81f7-2cf4f8de9e6b" />
+</Solution>
