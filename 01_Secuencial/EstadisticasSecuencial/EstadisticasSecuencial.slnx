@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="EstadisticasSecuencial.vcxproj" />
+  <Project Path="EstadisticasSecuencial.vcxproj" Id="6249fcd9-fcf5-415c-b269-9aae1b358ee8" />
 </Solution>

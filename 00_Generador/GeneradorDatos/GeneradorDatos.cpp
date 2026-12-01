@@ -20,7 +20,6 @@ int main() {
 
     // Generación paralela usando OpenMP
     // Cada hilo tiene su propio generador con una semilla determinista basada en su ID
-    // para que tus compañeros obtengan EXACTAMENTE los mismos números.
 #pragma omp parallel
     {
         int thread_id = omp_get_thread_num();

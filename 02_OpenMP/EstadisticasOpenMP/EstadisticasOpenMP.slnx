@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="EstadisticasOpenMP.vcxproj" />
+  <Project Path="EstadisticasOpenMP.vcxproj" Id="fa76e448-68f1-4520-b69a-dad9e7999f18" />
 </Solution>
